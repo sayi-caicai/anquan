@@ -1,0 +1,6 @@
+# HongGuo Lite - conservative domain-only conversion for AppsConnect
+# Source: https://github.com/k6nfmm7dbr-commits/hongguo-lite/blob/main/surge/hongguo-lite.sgmodule (Minis)
+# Shared Pangle domains may affect other apps. No telemetry or broad keyword rules.
+payload:
+  - '+.pglstatp-toutiao.com'
+  - '+.pglstatp-toutiao-b.com'
