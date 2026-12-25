@@ -1,0 +1,13 @@
+# Claude / Claude Code proxy routing for AppsConnect
+# Source: https://code.claude.com/docs/en/network-config
+# Set exit policy to a proxy-only group, with no DIRECT fallback.
+# Core service domains plus browser authentication checks.
+# Shared third-party package registries, GitHub and storage are excluded.
+payload:
+  - '+.anthropic.com'
+  - '+.claude.ai'
+  - '+.claude.com'
+  - '+.claudeusercontent.com'
+  - '+.claudemcpcontent.com'
+  - '+.hcaptcha.com'
+  - 'challenges.cloudflare.com'
